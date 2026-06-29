@@ -1,0 +1,6 @@
+{
+  "name": "AMIS CLASSE AUTO",
+  "description": "Application de gestion pour garage de réparation automobile avec base de données véhicules complète (châssis, historique, photos, kilométrage), entrées et sorties d'ateliers, calendrier et statistiques par prestataire (ARVAL, WAFA LLD, CHAABI LLD, ALD, PARTICULIERS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
